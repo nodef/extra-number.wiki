@@ -13,7 +13,7 @@ number.properDivisors(6);
 // [1, 2, 3]
 
 number.properDivisors(1);
-// [1]
+// []
 
 number.properDivisors(0);
 // []
