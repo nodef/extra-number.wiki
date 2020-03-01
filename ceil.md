@@ -9,8 +9,8 @@ number.ceil(n, [pre]);
 ```javascript
 const number = require('extra-number');
 
-number.ceil(9.135);
-// 9
+number.ceil(9.121);
+// 10
 
 number.ceil(9.121, 0.01);
 // 9.13
