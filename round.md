@@ -31,6 +31,7 @@ number.round(0.1*0.2);
 
 ### references
 
+- [float: by @mex](https://www.npmjs.com/package/float)
 - [How to deal with floating point number precision in JavaScript?](https://stackoverflow.com/questions/1458633/how-to-deal-with-floating-point-number-precision-in-javascript)
 
 [number precision problems]: https://stackoverflow.com/questions/1458633/how-to-deal-with-floating-point-number-precision-in-javascript
