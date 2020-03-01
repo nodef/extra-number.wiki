@@ -19,6 +19,9 @@ number.fromRoman('- x c i x');
 
 number.fromRoman('IIII');
 // 4 (additive notation)
+
+number.fromRoman('XXIIII');
+// 24 (additive notation)
 ```
 
 [roman numerals]: https://en.wikipedia.org/wiki/Roman_numerals
