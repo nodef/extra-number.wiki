@@ -8,14 +8,17 @@ number.fromRoman(txt);
 ```javascript
 const number = require('extra-number');
 
-number.fromRoman('DCXLIX');
-// 649
+number.fromRoman('IX');
+// 9
 
 number.fromRoman('CMXXVIII');
 // 928
 
 number.fromRoman('- x c i x');
 // -99
+
+number.fromRoman('IIII');
+// 4 (additive notation)
 ```
 
 [roman numerals]: https://en.wikipedia.org/wiki/Roman_numerals
