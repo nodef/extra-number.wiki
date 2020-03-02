@@ -3,13 +3,13 @@ Rounds up number to specific precision.
 ```javascript
 number.ceil(n, [pre]);
 // n:   a number
-// pre: to precision (1)
+// pre: to precision
 ```
 
 ```javascript
 const number = require('extra-number');
 
-number.ceil(9.121);
+number.ceil(9.121, 1);
 // 10
 
 number.ceil(9.121, 0.01);
