@@ -1,7 +1,7 @@
 Rounds up number to specific precision.
 
 ```javascript
-number.ceil(n, [pre]);
+number.ceil(n, pre);
 // n:   a number
 // pre: to precision
 ```
