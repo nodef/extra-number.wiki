@@ -1,15 +1,15 @@
 Rounds down number to specific precision.
 
 ```javascript
-number.floor(n, [pre]);
+number.floor(n, pre);
 // n:   a number
-// pre: to precision (1)
+// pre: to precision
 ```
 
 ```javascript
 const number = require('extra-number');
 
-number.floor(9.161);
+number.floor(9.161, 1);
 // 9
 
 number.floor(9.161, 0.01);
