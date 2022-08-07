@@ -1,25 +1,42 @@
-Gives a list of numbers that n is divisible by, except itself (see [proper divisors]).
+List all divisors of a number, except itself.
+
+> Similar: [properDivisors], [aliquotSum], [isPrime].
+
+<br>
 
 ```javascript
-number.properDivisors(n);
-// n: a number
-// --> [proper divisor/factor...]
+function properDivisors(x)
+// x: a number
 ```
+
+<br>
 
 ```javascript
-const number = require('extra-number');
+const {properDivisors} = require('extra-number');
 
-number.properDivisors(6);
-// [1, 2, 3]
 
-number.properDivisors(1);
-// []
+properDivisors(6);
+// → [1, 2, 3]
 
-number.properDivisors(0);
-// []
+properDivisors(1);
+// → []
 
-number.properDivisors(-24);
-// [1, 2, 3, 4, 6, 8, 12]
+properDivisors(0);
+// → []
+
+properDivisors(-24);
+// → [1, 2, 3, 4, 6, 8, 12]
 ```
 
-[proper divisors]: http://mathworld.wolfram.com/ProperDivisor.html
+<br>
+<br>
+
+
+## References
+
+- [Proper Divisor: Wolfram Mathworld](http://mathworld.wolfram.com/ProperDivisor.html)
+
+
+[properDivisors]: https://github.com/nodef/extra-number/wiki/properDivisors
+[aliquotSum]: https://github.com/nodef/extra-number/wiki/aliquotSum
+[isPrime]: https://github.com/nodef/extra-number/wiki/isPrime

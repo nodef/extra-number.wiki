@@ -1,31 +1,41 @@
-Gives a number based on weight, within given range.
+Linearly interpolate a number between two numbers.
+
+> Similar: [constrain], [normalize], [remap], [lerp].
+
+<br>
 
 ```javascript
-number.lerp(s0, s1, w);
-// s0: start of range
-// s1: end of range
-// w:  weight (0->1)
+function lerp(x, y, t)
+// x: start number
+// y: stop number
+// t: interpolant ∈ [0, 1]
 ```
+
+<br>
 
 ```javascript
-const number = require('extra-number');
+const {lerp} = require('extra-number');
 
-number.lerp(2, 6, 0.2);
-// 2.8
 
-number.lerp(2, 6, 0.5);
-// 4
-
-number.lerp(2, 6, 0.8);
-// 5.2
+lerp(80, 320, 0.8);
+// → 272
+lerp(80, 320, 0.20);
+// → 128
+lerp(80, 320, 0.32);
+// → 156.8
 ```
 
-### references
+<br>
+<br>
 
-- [lerp: Processing](https://processing.org/reference/lerp_.html)
-- [std::lerp: C++ reference](https://en.cppreference.com/w/cpp/numeric/lerp)
-- [lerp: by @mattdesl](https://www.npmjs.com/package/lerp)
-- [Mathf.Lerp: Unity](https://docs.unity3d.com/ScriptReference/Mathf.Lerp.html)
-- [lerp: DirectX HLSL](https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-lerp)
-- [lerp: CG toolkit](https://developer.download.nvidia.com/cg/lerp.html)
-- [Linear interpolation: Wikipedia](https://en.wikipedia.org/wiki/Linear_interpolation)
+
+## References
+
+- [lerp(): Processing reference](https://processing.org/reference/lerp_.html)
+- [Vector3.Lerp: Unity documentation](https://docs.unity3d.com/ScriptReference/Vector3.Lerp.html)
+
+
+[lerp]: https://github.com/nodef/extra-number/wiki/lerp
+[constrain]: https://github.com/nodef/extra-number/wiki/constrain
+[normalize]: https://github.com/nodef/extra-number/wiki/normalize
+[remap]: https://github.com/nodef/extra-number/wiki/remap

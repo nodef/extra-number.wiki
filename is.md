@@ -1,27 +1,38 @@
-Checks if value is [number].
+Check if value is a number.
+
+<br>
 
 ```javascript
-number.is(x);
-// x: a value
+function is(v)
+// v: a value
 ```
+
+<br>
 
 ```javascript
-const number = require('extra-number');
+const {is} = require('extra-number');
 
-number.is(3.14);
-// true
 
-number.is(NaN);
-// true (an unexpressable number)
+is(3.14);
+// → true
 
-number.is('3.14');
-// false
+is(NaN);
+// → true (an unexpressable number)
 
-number.is({'value': 3.14});
-// false
+is('3.14');
+// → false
 
-number.is(null);
-// false
+is({'value': 3.14});
+// → false
+
+is(null);
+// → false
 ```
 
-[number]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number
+<br>
+<br>
+
+
+## References
+
+- [Number: MDN Web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)

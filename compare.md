@@ -1,21 +1,33 @@
-Compares 2 numbers.
+Compare two numbers.
+
+<br>
 
 ```javascript
-number.compare(n1, n2);
-// n1: first number
-// n2: second number
-// --> -1: n1<n2, 0: n1=n2, 1: n1>n2
+function compare(x, y)
+// x: a number
+// y: another number
 ```
+
+<br>
 
 ```javascript
-const number = require('extra-number');
+const {compare} = require('extra-number');
 
-number.compare(10, 12);
-// -1
 
-number.compare(12, 12);
-// 0
+compare(10, 12);
+// → -1
 
-number.compare(17, 12);
-// 1
+compare(12, 12);
+// → 0
+
+compare(17, 12);
+// → 1
 ```
+
+<br>
+<br>
+
+
+## References
+
+- [String.prototype.localeCompare(): MDN Web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare)

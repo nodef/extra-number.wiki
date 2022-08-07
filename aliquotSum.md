@@ -1,25 +1,43 @@
-Gives sum of all [proper divisors] of n (see [aliquot sum]).
+Sum all proper divisors of a number.
+
+> Similar: [properDivisors], [aliquotSum], [isPrime].
+
+<br>
 
 ```javascript
-number.aliquotSum(n);
-// n: a number
+function aliquotSum(x)
+// x: a number
 ```
+
+<br>
 
 ```javascript
-const number = require('extra-number');
+const {aliquotSum} = require('extra-number');
 
-number.aliquotSum(6);
-// 6 (1+2+3)
 
-number.aliquotSum(1);
-// 0
+aliquotSum(6);
+// → 6 (1+2+3)
 
-number.aliquotSum(0);
-// 0
+aliquotSum(1);
+// → 0
 
-number.aliquotSum(-24);
-// 36 (1+2+3+4+6+8+12)
+aliquotSum(0);
+// → 0
+
+aliquotSum(-24);
+// → 36 (1+2+3+4+6+8+12)
 ```
 
-[proper divisors]: http://mathworld.wolfram.com/ProperDivisor.html
-[aliquot sum]: https://en.wikipedia.org/wiki/Aliquot_sum
+<br>
+<br>
+
+
+## References
+
+- [Proper Divisor: Wolfram Mathworld](https://mathworld.wolfram.com/ProperDivisor.html)
+- [Aliquot sum: Wikipedia](https://en.wikipedia.org/wiki/Aliquot_sum)
+
+
+[properDivisors]: https://github.com/nodef/extra-number/wiki/properDivisors
+[aliquotSum]: https://github.com/nodef/extra-number/wiki/aliquotSum
+[isPrime]: https://github.com/nodef/extra-number/wiki/isPrime

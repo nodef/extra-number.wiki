@@ -1,27 +1,33 @@
-Counts the number of [significant digits] of a number.
-> Based on the solution provided by [@Jos de Jong].
+Count the number of significant digits in a number.
+
+<br>
 
 ```javascript
-number.significantDigits(n);
-// n: a number
+function significantDigits(x)
+// x: a number
 ```
+
+<br>
 
 ```javascript
-const number = require('extra-number');
+const {significantDigits} = require('extra-number');
 
-number.significantDigits(0.0034);
-// 2
 
-number.significantDigits(120.5e50);
-// 4
+significantDigits(0.0034);
+// → 2
 
-number.significantDigits(120.5e-50);
-// 4
+significantDigits(120.5e50);
+// → 4
+
+significantDigits(120.5e-50);
+// → 4
 ```
 
-### references
+<br>
+<br>
 
+
+## References
+
+- [Significant figures: Wikipedia](https://en.wikipedia.org/wiki/Significant_figures)
 - [What is the fastest way to count the number of significant digits of a number?](https://stackoverflow.com/questions/22884720/what-is-the-fastest-way-to-count-the-number-of-significant-digits-of-a-number)
-
-[significant digits]: https://en.wikipedia.org/wiki/Significant_figures
-[@Jos de Jong]: https://stackoverflow.com/questions/22884720/what-is-the-fastest-way-to-count-the-number-of-significant-digits-of-a-number

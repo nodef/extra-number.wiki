@@ -1,38 +1,48 @@
-Rounds number to specific precision.
-> Also helps to deal with [number precision problems].
+Round a number to specific precision.
+
+> Similar: [floor], [ceil], [round].
+
+<br>
 
 ```javascript
-number.round(n, [pre]);
-// n:   a number
-// pre: to precision (1e-12)
+function round(x, pre)
+// x:   a number
+// pre: to precision [1]
 ```
+
+<br>
 
 ```javascript
-const number = require('extra-number');
+const {round} = require('extra-number');
 
-/* 1. round to specific precision */
-number.round(9.135, 1);
-// 9
 
-number.round(9.135, 1e-2);
-// 9.14
+round(9.135, 1);
+// → 9
 
-number.round(9.1357, 0.05);
-// 9.15
+round(9.135, 1e-2);
+// → 9.14
 
- 
-/* 2. round precision errors */
-0.1*0.2
-// 0.020000000000000004
+round(9.1357, 0.05);
+// → 9.15
 
-number.round(0.1*0.2);
-// 0.02
+0.1 + 0.2
+// → 0.30000000000000004 (why?)
+
+round(0.1 + 0.2, 1e-12);
+// → 0.3 (nice!)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [How to deal with floating point number precision in JavaScript?](https://stackoverflow.com/questions/1458633/how-to-deal-with-floating-point-number-precision-in-javascript)
-- [fixfloat: by @dragonwong](https://www.npmjs.com/package/fixfloat)
-- [float: by @mex](https://www.npmjs.com/package/float)
+- [fixfloat package by @dragonwong](https://www.npmjs.com/package/fixfloat)
+- [float package by Michael Storgaard](https://www.npmjs.com/package/float)
 
-[number precision problems]: https://stackoverflow.com/questions/1458633/how-to-deal-with-floating-point-number-precision-in-javascript
+
+[floor]: https://github.com/nodef/extra-number/wiki/floor
+[ceil]: https://github.com/nodef/extra-number/wiki/ceil
+[round]: https://github.com/nodef/extra-number/wiki/round

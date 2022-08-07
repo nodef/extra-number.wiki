@@ -1,24 +1,40 @@
-Rounds down number to specific precision.
+Round down a number to specific precision.
+
+> Similar: [floor], [ceil], [round].
+
+<br>
 
 ```javascript
-number.floor(n, pre);
-// n:   a number
-// pre: to precision
+function floor(x, pre)
+// x:   a number
+// pre: to precision (1)
 ```
+
+<br>
 
 ```javascript
-const number = require('extra-number');
+const {floor} = require('extra-number');
 
-number.floor(9.161, 1);
-// 9
 
-number.floor(9.161, 0.01);
-// 9.16
+floor(9.161, 1);
+// → 9
 
-number.floor(9.1617, 0.05);
-// 9.15
+floor(9.161, 0.01);
+// → 9.16
+
+floor(9.1617, 0.05);
+// → 9.15
 ```
 
-### references
+<br>
+<br>
 
-- [float: by @mex](https://www.npmjs.com/package/float)
+
+## References
+
+- [float package by Michael Storgaard](https://www.npmjs.com/package/float)
+
+
+[floor]: https://github.com/nodef/extra-number/wiki/floor
+[ceil]: https://github.com/nodef/extra-number/wiki/ceil
+[round]: https://github.com/nodef/extra-number/wiki/round
