@@ -12,16 +12,16 @@ function variance(...xs)
 <br>
 
 ```javascript
-const {variance} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-variance(1, 2);
+xnumber.variance(1, 2);
 // → 0.25
 
-variance(1, 2, 3);
+xnumber.variance(1, 2, 3);
 // → 0.6666666666666666
 
-variance(1, 2, 3, 4);
+xnumber.variance(1, 2, 3, 4);
 // → 1.25
 ```
 

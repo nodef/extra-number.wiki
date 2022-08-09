@@ -12,13 +12,13 @@ function radians(x)
 <br>
 
 ```javascript
-const {radians} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-radians(180);
+xnumber.radians(180);
 // → 3.141592653589793
 
-radians(60);
+xnumber.radians(60);
 // → 1.0471975511965976
 ```
 

@@ -13,14 +13,16 @@ function factorial(n, k)
 <br>
 
 ```javascript
-const {factorial} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-factorial(5);
+xnumber.factorial(5);
 // → 120
-factorial(6);
+
+xnumber.factorial(6);
 // → 720
-factorial(7);
+
+xnumber.factorial(7);
 // → 5040
 ```
 

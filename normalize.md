@@ -14,12 +14,13 @@ function normalize(x, r, R)
 <br>
 
 ```javascript
-const {normalize} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-normalize(20, 0, 50);
+xnumber.normalize(20, 0, 50);
 // → 0.4
-normalize(-10, 0, 100);
+
+xnumber.normalize(-10, 0, 100);
 // → -0.1
 ```
 

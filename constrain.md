@@ -14,14 +14,16 @@ function constrain(x, min, max)
 <br>
 
 ```javascript
-const {constrain} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-constrain(20, 0, 50);
+xnumber.constrain(20, 0, 50);
 // → 20
-constrain(-10, 0, 100);
+
+xnumber.constrain(-10, 0, 100);
 // → 0
-constrain(120, 0, 100);
+
+xnumber.constrain(120, 0, 100);
 // → 100
 ```
 

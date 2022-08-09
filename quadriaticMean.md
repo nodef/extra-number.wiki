@@ -12,16 +12,16 @@ function quadriaticMean(...xs)
 <br>
 
 ```javascript
-const {quadriaticMean} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-quadriaticMean(1, 2);
+xnumber.quadriaticMean(1, 2);
 // → 1.5811388300841898  (Math.sqrt(5/2))
 
-quadriaticMean(1, 2, 3);
+xnumber.quadriaticMean(1, 2, 3);
 // → 2.160246899469287  (Math.sqrt(14/3))
 
-quadriaticMean(1, 2, 3, 4);
+xnumber.quadriaticMean(1, 2, 3, 4);
 // → 2.7386127875258306  (Math.sqrt(30/4))
 ```
 
@@ -34,6 +34,7 @@ quadriaticMean(1, 2, 3, 4);
 - [Root mean square: Wikipedia](https://en.wikipedia.org/wiki/Root_mean_square)
 
 
+[arithmethicMean]: https://github.com/nodef/extra-math/wiki/arithmethicMean
 [quadriaticMean]: https://github.com/nodef/extra-number/wiki/quadriaticMean
 [geometricMean]: https://github.com/nodef/extra-number/wiki/geometricMean
 [harmonicMean]: https://github.com/nodef/extra-number/wiki/harmonicMean

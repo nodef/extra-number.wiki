@@ -1,6 +1,6 @@
 Check if number is prime.
 
-> Similar: [properDivisors], [aliquotSum], [isPrime].
+> Similar: [properDivisors], [primeFactors], [primeExponentials], [isPrime].
 
 <br>
 
@@ -12,22 +12,22 @@ function isPrime(x)
 <br>
 
 ```javascript
-const {isPrime} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-isPrime(7);
+xnumber.isPrime(7);
 // → true
 
-isPrime(53);
+xnumber.isPrime(53);
 // → true
 
-isPrime(4);
+xnumber.isPrime(4);
 // → false
 
-isPrime(1);
+xnumber.isPrime(1);
 // → false
 
-isPrime(0);
+xnumber.isPrime(0);
 // → false
 ```
 
@@ -43,3 +43,5 @@ isPrime(0);
 [properDivisors]: https://github.com/nodef/extra-number/wiki/properDivisors
 [aliquotSum]: https://github.com/nodef/extra-number/wiki/aliquotSum
 [isPrime]: https://github.com/nodef/extra-number/wiki/isPrime
+[primeFactors]: https://github.com/nodef/extra-number/wiki/primeFactors
+[primeExponentials]: https://github.com/nodef/extra-number/wiki/primeExponentials

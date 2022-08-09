@@ -13,16 +13,16 @@ function floor(x, pre)
 <br>
 
 ```javascript
-const {floor} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-floor(9.161, 1);
+xnumber.floor(9.161, 1);
 // → 9
 
-floor(9.161, 0.01);
+xnumber.floor(9.161, 0.01);
 // → 9.16
 
-floor(9.1617, 0.05);
+xnumber.floor(9.1617, 0.05);
 // → 9.15
 ```
 

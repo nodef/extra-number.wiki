@@ -14,14 +14,16 @@ function lerp(x, y, t)
 <br>
 
 ```javascript
-const {lerp} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-lerp(80, 320, 0.8);
+xnumber.lerp(80, 320, 0.8);
 // → 272
-lerp(80, 320, 0.20);
+
+xnumber.lerp(80, 320, 0.20);
 // → 128
-lerp(80, 320, 0.32);
+
+xnumber.lerp(80, 320, 0.32);
 // → 156.8
 ```
 

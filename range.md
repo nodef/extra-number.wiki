@@ -12,16 +12,16 @@ function range(...xs)
 <br>
 
 ```javascript
-const {range} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-range(1, 7);
+xnumber.range(1, 7);
 // → 6
 
-range(1, 7, 6);
+xnumber.range(1, 7, 6);
 // → 6
 
-range(1, 7, 8, 6);
+xnumber.range(1, 7, 8, 6);
 // → 7
 ```
 

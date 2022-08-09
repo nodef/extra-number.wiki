@@ -1,6 +1,6 @@
 Sum all proper divisors of a number.
 
-> Similar: [properDivisors], [aliquotSum], [isPrime].
+> Similar: [properDivisors], [aliquotSum].
 
 <br>
 
@@ -12,19 +12,19 @@ function aliquotSum(x)
 <br>
 
 ```javascript
-const {aliquotSum} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-aliquotSum(6);
+xnumber.aliquotSum(6);
 // → 6 (1+2+3)
 
-aliquotSum(1);
+xnumber.aliquotSum(1);
 // → 0
 
-aliquotSum(0);
+xnumber.aliquotSum(0);
 // → 0
 
-aliquotSum(-24);
+xnumber.aliquotSum(-24);
 // → 36 (1+2+3+4+6+8+12)
 ```
 
@@ -40,4 +40,3 @@ aliquotSum(-24);
 
 [properDivisors]: https://github.com/nodef/extra-number/wiki/properDivisors
 [aliquotSum]: https://github.com/nodef/extra-number/wiki/aliquotSum
-[isPrime]: https://github.com/nodef/extra-number/wiki/isPrime

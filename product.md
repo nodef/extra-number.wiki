@@ -12,16 +12,16 @@ function product(...xs)
 <br>
 
 ```javascript
-const {product} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-product(1, 2);
+xnumber.product(1, 2);
 // → 2
 
-product(1, 2, 3);
+xnumber.product(1, 2, 3);
 // → 6
 
-product(1, 2, 3, 4);
+xnumber.product(1, 2, 3, 4);
 // → 24
 ```
 

@@ -13,22 +13,22 @@ function round(x, pre)
 <br>
 
 ```javascript
-const {round} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-round(9.135, 1);
+xnumber.round(9.135, 1);
 // → 9
 
-round(9.135, 1e-2);
+xnumber.round(9.135, 1e-2);
 // → 9.14
 
-round(9.1357, 0.05);
+xnumber.round(9.1357, 0.05);
 // → 9.15
 
 0.1 + 0.2
 // → 0.30000000000000004 (why?)
 
-round(0.1 + 0.2, 1e-12);
+xnumber.round(0.1 + 0.2, 1e-12);
 // → 0.3 (nice!)
 ```
 

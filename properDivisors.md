@@ -1,6 +1,7 @@
 List all divisors of a number, except itself.
 
-> Similar: [properDivisors], [aliquotSum], [isPrime].
+> Similar: [properDivisors], [aliquotSum].<br>
+> Similar: [properDivisors], [primeFactors], [primeExponentials], [isPrime].
 
 <br>
 
@@ -12,19 +13,19 @@ function properDivisors(x)
 <br>
 
 ```javascript
-const {properDivisors} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-properDivisors(6);
+xnumber.properDivisors(6);
 // → [1, 2, 3]
 
-properDivisors(1);
+xnumber.properDivisors(1);
 // → []
 
-properDivisors(0);
+xnumber.properDivisors(0);
 // → []
 
-properDivisors(-24);
+xnumber.properDivisors(-24);
 // → [1, 2, 3, 4, 6, 8, 12]
 ```
 
@@ -40,3 +41,5 @@ properDivisors(-24);
 [properDivisors]: https://github.com/nodef/extra-number/wiki/properDivisors
 [aliquotSum]: https://github.com/nodef/extra-number/wiki/aliquotSum
 [isPrime]: https://github.com/nodef/extra-number/wiki/isPrime
+[primeFactors]: https://github.com/nodef/extra-number/wiki/primeFactors
+[primeExponentials]: https://github.com/nodef/extra-number/wiki/primeExponentials

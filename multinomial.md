@@ -12,16 +12,16 @@ function multinomial(...ks)
 <br>
 
 ```javascript
-const {multinomial} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-multinomial(1, 2);
+xnumber.multinomial(1, 2);
 // → 3
 
-multinomial(1, 2, 3);
+xnumber.multinomial(1, 2, 3);
 // → 60
 
-multinomial(1, 2, 3, 4);
+xnumber.multinomial(1, 2, 3, 4);
 // → 12600
 ```
 

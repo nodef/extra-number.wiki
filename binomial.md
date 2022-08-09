@@ -13,16 +13,16 @@ function binomial(n, k)
 <br>
 
 ```javascript
-const {binomial} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-binomial(4, 1);
+xnumber.binomial(4, 1);
 // → 4
 
-binomial(4, 2);
+xnumber.binomial(4, 2);
 // → 6
 
-binomial(4, 3);
+xnumber.binomial(4, 3);
 // → 4
 ```
 

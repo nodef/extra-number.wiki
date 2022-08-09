@@ -13,16 +13,16 @@ function rem(x, y)
 <br>
 
 ```javascript
-const {rem} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-rem(1, 10);
+xnumber.rem(1, 10);
 // → 1
 
-rem(-1, 10);
+xnumber.rem(-1, 10);
 // → -1
 
-rem(1, -10);
+xnumber.rem(1, -10);
 // → 1
 ```
 

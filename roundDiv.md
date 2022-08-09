@@ -13,16 +13,16 @@ function roundDiv(x, y)
 <br>
 
 ```javascript
-const {roundDiv} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-roundDiv(15, 4);
+xnumber.roundDiv(15, 4);
 // → 4
 
-roundDiv(2, 2);
+xnumber.roundDiv(2, 2);
 // → 1
 
-roundDiv(-15, 4);
+xnumber.roundDiv(-15, 4);
 // → -4
 ```
 

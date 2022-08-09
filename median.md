@@ -12,16 +12,16 @@ function median(...xs)
 <br>
 
 ```javascript
-const {median} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-median(1, 7);
+xnumber.median(1, 7);
 // → 4
 
-median(1, 7, 8);
+xnumber.median(1, 7, 8);
 // → 7
 
-median(1, 7, 8, 10);
+xnumber.median(1, 7, 8, 10);
 // → 7.5
 ```
 

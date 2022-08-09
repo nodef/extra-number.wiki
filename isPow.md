@@ -13,16 +13,16 @@ function isPow(x, n)
 <br>
 
 ```javascript
-const {isPow} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-isPow(32, 2);
+xnumber.isPow(32, 2);
 // → true
 
-isPow(32, 4);
+xnumber.isPow(32, 4);
 // → false
 
-isPow(64, 4);
+xnumber.isPow(64, 4);
 // → true
 ```
 

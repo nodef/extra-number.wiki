@@ -10,22 +10,22 @@ function is(v)
 <br>
 
 ```javascript
-const {is} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-is(3.14);
+xnumber.is(3.14);
 // → true
 
-is(NaN);
+xnumber.is(NaN);
 // → true (an unexpressable number)
 
-is('3.14');
+xnumber.is('3.14');
 // → false
 
-is({'value': 3.14});
+xnumber.is({'value': 3.14});
 // → false
 
-is(null);
+xnumber.is(null);
 // → false
 ```
 

@@ -11,12 +11,13 @@ function root(x, n)
 <br>
 
 ```javascript
-const {root} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-root(25, 2);
+xnumber.root(25, 2);
 // → 5
-root(-8, 3);
+
+xnumber.root(-8, 3);
 // → -2
 ```
 

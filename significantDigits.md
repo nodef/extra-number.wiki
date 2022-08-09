@@ -10,16 +10,16 @@ function significantDigits(x)
 <br>
 
 ```javascript
-const {significantDigits} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-significantDigits(0.0034);
+xnumber.significantDigits(0.0034);
 // → 2
 
-significantDigits(120.5e50);
+xnumber.significantDigits(120.5e50);
 // → 4
 
-significantDigits(120.5e-50);
+xnumber.significantDigits(120.5e-50);
 // → 4
 ```
 

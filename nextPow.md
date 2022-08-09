@@ -1,4 +1,4 @@
-Find next power-of-n of a number.
+Find smallest power-of-n greater than or equal to given number.
 
 > Similar: [isPow], [prevPow], [nextPow].
 
@@ -13,16 +13,16 @@ function nextPow(x, n)
 <br>
 
 ```javascript
-const {nextPow} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-nextPow(29, 2);
+xnumber.nextPow(32, 2);
 // → 32
 
-nextPow(29, 4);
-// → 64
+xnumber.nextPow(29, 2);
+// → 32
 
-nextPow(29, 3);
+xnumber.nextPow(29, 3);
 // → 81
 ```
 

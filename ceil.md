@@ -13,16 +13,16 @@ function ceil(x, pre)
 <br>
 
 ```javascript
-const {ceil} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-ceil(9.121, 1);
+xnumber.ceil(9.121, 1);
 // → 10
 
-ceil(9.121, 0.01);
+xnumber.ceil(9.121, 0.01);
 // → 9.13
 
-ceil(9.1217, 0.05);
+xnumber.ceil(9.1217, 0.05);
 // → 9.15
 ```
 

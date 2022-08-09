@@ -11,17 +11,17 @@ function compare(x, y)
 <br>
 
 ```javascript
-const {compare} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-compare(10, 12);
-// → -1
+xnumber.compare(10, 12);
+// → -2  (-ve)
 
-compare(12, 12);
+xnumber.compare(12, 12);
 // → 0
 
-compare(17, 12);
-// → 1
+xnumber.compare(17, 12);
+// → 5  (+ve)
 ```
 
 <br>

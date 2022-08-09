@@ -11,16 +11,19 @@ function log(x, b)
 <br>
 
 ```javascript
-const {log} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-log(Math.E);
+xnumber.log(Math.E);
 // → 1
-log(10);
+
+xnumber.log(10);
 // → 2.302585092994046
-log(243, 3);
+
+xnumber.log(243, 3);
 // → 5
-log(64, 2);
+
+xnumber.log(64, 2);
 // → 6
 ```
 

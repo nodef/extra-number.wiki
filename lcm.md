@@ -12,16 +12,16 @@ function lcm(...xs)
 <br>
 
 ```javascript
-const {lcm} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-lcm(2, 3);
+xnumber.lcm(2, 3);
 // → 6
 
-lcm(2, 3, 4);
+xnumber.lcm(2, 3, 4);
 // → 12
 
-lcm(2, 3, 4, 5);
+xnumber.lcm(2, 3, 4, 5);
 // → 60
 ```
 

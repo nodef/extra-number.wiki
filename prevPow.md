@@ -1,4 +1,4 @@
-Get previous power-of-n of a number.
+Find largest power-of-n less than or equal to given number.
 
 > Similar: [isPow], [prevPow], [nextPow].
 
@@ -13,16 +13,16 @@ function prevPow(x, n)
 <br>
 
 ```javascript
-const {prevPow} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-prevPow(35, 2);
+xnumber.prevPow(32, 2);
 // → 32
 
-prevPow(35, 4);
-// → 16
+xnumber.prevPow(35, 2);
+// → 32
 
-prevPow(35, 3);
+xnumber.prevPow(35, 3);
 // → 27
 ```
 

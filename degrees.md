@@ -12,13 +12,13 @@ function degrees(x)
 <br>
 
 ```javascript
-const {degrees} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-degrees(3);
+xnumber.degrees(3);
 // → 171.88733853924697
 
-degrees(1);
+xnumber.degrees(1);
 // → 57.29577951308232
 ```
 

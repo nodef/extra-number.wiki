@@ -13,16 +13,16 @@ function floorDiv(x, y)
 <br>
 
 ```javascript
-const {floorDiv} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-floorDiv(15, 4);
+xnumber.floorDiv(15, 4);
 // → 3
 
-floorDiv(2, 2);
+xnumber.floorDiv(2, 2);
 // → 1
 
-floorDiv(-15, 4);
+xnumber.floorDiv(-15, 4);
 // → -4
 ```
 

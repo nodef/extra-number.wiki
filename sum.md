@@ -12,16 +12,16 @@ function sum(...xs)
 <br>
 
 ```javascript
-const {sum} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-sum(1, 2);
+xnumber.sum(1, 2);
 // → 3
 
-sum(1, 2, 3);
+xnumber.sum(1, 2, 3);
 // → 6
 
-sum(1, 2, 3, 4);
+xnumber.sum(1, 2, 3, 4);
 // → 10
 ```
 

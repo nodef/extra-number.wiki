@@ -13,16 +13,16 @@ function arithmeticMean(...xs)
 <br>
 
 ```javascript
-const {arithmethicMean} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-arithmethicMean(1, 2);
+xnumber.arithmethicMean(1, 2);
 // → 1.5
 
-arithmethicMean(1, 2, 3);
+xnumber.arithmethicMean(1, 2, 3);
 // → 2
 
-arithmethicMean(1, 2, 3, 4);
+xnumber.arithmethicMean(1, 2, 3, 4);
 // → 2.5
 ```
 

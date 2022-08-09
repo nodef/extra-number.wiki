@@ -16,12 +16,13 @@ function remap(x, r, R, t, T)
 <br>
 
 ```javascript
-const {remap} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-remap(25, 0, 100, 0, 1366);
+xnumber.remap(25, 0, 100, 0, 1366);
 // → 341.5
-remap(110, 0, 100, -20, -10);
+
+xnumber.remap(110, 0, 100, -20, -10);
 // → -9
 ```
 

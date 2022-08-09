@@ -13,16 +13,16 @@ function ceilDiv(x, y)
 <br>
 
 ```javascript
-const {ceilDiv} = require('extra-number');
+const xnumber = require('extra-number');
 
 
-ceilDiv(15, 4);
+xnumber.ceilDiv(15, 4);
 // → 4
 
-ceilDiv(2, 2);
+xnumber.ceilDiv(2, 2);
 // → 1
 
-ceilDiv(-15, 4);
+xnumber.ceilDiv(-15, 4);
 // → -3
 ```
 
